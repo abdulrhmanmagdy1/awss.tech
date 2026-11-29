@@ -1,16 +1,1 @@
-{
-  "name": "اوس ديجيتال | AWS Digital",
-  "short_name": "AWS Digital",
-  "description": "شركة سعودية متخصصة في برمجة تطبيقات الجوال وتطوير مواقع الويب.",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#0b1020",
-  "icons": [
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name": "اوس ديجيتال | AWS Digital", "short_name": "AWS Digital", "icons": [{"src": "/assets/img/logo.png", "sizes": "713x700", "type": "image/png"}], "start_url": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0a1222"}
