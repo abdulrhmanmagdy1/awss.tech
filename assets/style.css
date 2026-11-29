@@ -79,7 +79,7 @@ h3{font-weight:700;line-height:1.5}
 .hero .lead{margin-top:20px;max-width:620px}
 .lead{color:var(--mut);font-size:clamp(.98rem,1.5vw,1.1rem);font-weight:400;line-height:2.05}
 /* circled word — old brand identity touch */
-.circ{position:relative;display:inline-block;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--blue3)}
+.circ{position:relative;display:inline-block;background:none;color:var(--blue3);-webkit-text-fill-color:var(--blue3)}
 .circ svg{position:absolute;inset:-14% -9%;width:118%;height:128%;overflow:visible;pointer-events:none}
 .circ ellipse{fill:none;stroke:var(--mint);stroke-width:4.5;stroke-linecap:round;stroke-dasharray:330;stroke-dashoffset:330;animation:drawc 1.1s .7s ease forwards;transform:rotate(-3deg);transform-origin:center}
 @keyframes drawc{to{stroke-dashoffset:0}}
