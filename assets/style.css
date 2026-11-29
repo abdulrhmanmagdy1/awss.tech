@@ -389,3 +389,12 @@ select option{background:#0e1729;color:#e6edf7}
 .soc.dark a{background:rgba(255,255,255,.05);border-color:var(--line);color:#e6edf7}
 .bbar{background:rgba(11,17,33,.88);border-top-color:rgba(255,255,255,.08)}
 .bbar a{color:#9fb0c8}
+/* logo tiles: frosted glass instead of white; brand-colored logos fill the tile */
+.logos img{background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 16px 34px -16px rgba(0,0,0,.6)}
+.logos li.fb img{padding:0;background:none;object-fit:cover;border-color:rgba(255,255,255,.12)}
+/* phone mockup is a light screen: keep its text dark on the dark theme */
+.ph-scr{color:#1b2538}
+.bub.c{color:#1b2538}
+.bub.r{color:#fff}
+/* floating chips: solid frosted navy so they read over the light phone screen */
+.chip.glass{background:rgba(14,23,41,.86);border-color:rgba(255,255,255,.14);color:#f1f5fb}
