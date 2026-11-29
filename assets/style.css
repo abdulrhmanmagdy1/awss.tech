@@ -398,3 +398,6 @@ select option{background:#0e1729;color:#e6edf7}
 .bub.r{color:#fff}
 /* floating chips: solid frosted navy so they read over the light phone screen */
 .chip.glass{background:rgba(14,23,41,.86);border-color:rgba(255,255,255,.14);color:#f1f5fb}
+/* new logo carries its own dark background: show as a rounded tile, no white backing */
+.brand img,.ft-logo img{background:none;padding:0;border-radius:10px}
+.ph-top img{border-radius:50%;border:0}
