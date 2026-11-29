@@ -26,8 +26,7 @@
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
   // contact form -> whatsapp
-  var f = document.getElementById('waform');
-  if (f) {
+  document.querySelectorAll('.waform').forEach(function (f) {
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var n = f.elements.n.value.trim();
@@ -36,5 +35,5 @@
       var txt = f.getAttribute('data-pre') + '\n' + n + ' — ' + t + '\n' + m;
       window.open(f.getAttribute('data-wa') + '?text=' + encodeURIComponent(txt), '_blank', 'noopener');
     });
-  }
+  });
 })();
