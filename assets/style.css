@@ -72,6 +72,8 @@ h3{font-weight:700;line-height:1.5}
   radial-gradient(44% 34% at 4% 38%,rgba(18,86,196,.13),transparent 70%),
   radial-gradient(38% 30% at 60% 96%,rgba(57,160,244,.12),transparent 70%);pointer-events:none}
 .hero-g{position:relative;display:grid;gap:44px;align-items:center}
+.hero-t{position:relative;z-index:2}
+[dir=ltr] .hero h1{font-size:clamp(2.05rem,8.4vw,2.7rem);letter-spacing:-.02em}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;color:var(--blue3);background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(20,121,226,.22);padding:8px 16px;border-radius:99px;margin-bottom:22px;box-shadow:var(--sh)}
 .hero h1{font-size:clamp(2.5rem,10vw,3.1rem);line-height:1.25;letter-spacing:-.015em}
 .hero .lead{margin-top:20px;max-width:620px}
@@ -298,6 +300,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2.5px solid v
   .hero{padding:140px 0 70px}
   .hero-g{grid-template-columns:1.05fr .95fr;gap:36px}
   .hero h1{font-size:clamp(2.7rem,4.6vw,4.3rem);line-height:1.22}
+  [dir=ltr] .hero h1{font-size:clamp(2.5rem,4vw,3.7rem)}
   .viz{padding:10px 0}
   .phone{width:310px}
   .sec{padding:clamp(72px,9vw,110px) 0}
