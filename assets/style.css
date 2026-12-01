@@ -407,3 +407,4 @@ select option{background:#0e1729;color:#e6edf7}
 .hero-tel b{color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.04em}
 .hero-tel:hover b{color:#22d3ee}
 .hero-tel{flex-wrap:wrap;line-height:1.8}
+.hero-tel{margin-top:2.4em}
