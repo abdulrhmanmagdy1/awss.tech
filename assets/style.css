@@ -401,3 +401,8 @@ select option{background:#0e1729;color:#e6edf7}
 /* new logo carries its own dark background: show as a rounded tile, no white backing */
 .brand img,.ft-logo img{background:none;padding:0;border-radius:10px}
 .ph-top img{border-radius:50%;border:0}
+/* hero call line under the intro */
+.hero-tel{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:1rem;color:var(--mut)}
+.hero-tel .ic{color:#22d3ee}
+.hero-tel b{color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.04em}
+.hero-tel:hover b{color:#22d3ee}
