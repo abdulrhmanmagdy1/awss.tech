@@ -408,3 +408,32 @@ select option{background:#0e1729;color:#e6edf7}
 .hero-tel:hover b{color:#22d3ee}
 .hero-tel{flex-wrap:wrap;line-height:1.8}
 .hero-tel{margin-top:2.4em}
+/* ================= portfolio project pages ================= */
+a.card.wk{color:inherit}
+.wk-store{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:700;color:#e6edf7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:3px 10px;border-radius:99px;margin-inline-start:6px;margin-bottom:11px}
+.wk .card-l{margin-top:12px}
+.logos li a{display:flex;flex-direction:column;align-items:center;gap:12px;color:inherit}
+.pj-hero .wrap{max-width:var(--max)}
+.pj-head{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.pj-logo{width:96px;height:96px;border-radius:24px;object-fit:contain;background:#fff;padding:10px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);flex:none}
+.pj-logo.fb{padding:0;object-fit:cover;background:none}
+.pj-head h1{margin:6px 0 8px}
+.pj-head .lead{margin-top:0}
+.plats{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.plat{font-size:.78rem;font-weight:700;color:#c9d4e5;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);padding:4px 12px;border-radius:99px}
+.stores{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.store-btn{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:9px 18px 9px 16px;transition:.2s}
+.store-btn:hover{border-color:#fff;transform:translateY(-1px)}
+.store-btn .ic{width:26px;height:26px}
+.store-btn span{display:flex;flex-direction:column;line-height:1.25;font-weight:700;font-size:1.05rem;direction:ltr;text-align:left}
+.store-btn small{font-size:.66rem;font-weight:500;opacity:.85;direction:rtl}
+[dir=ltr] .store-btn small{direction:ltr}
+.gallery{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.gallery figure{flex:0 0 min(62vw,250px);scroll-snap-align:start;border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:0 22px 44px -24px rgba(0,0,0,.7);background:#0e1729}
+.gallery img{width:100%;height:auto;display:block}
+.gal-sub{margin:34px 0 14px;font-size:1.1rem}
+.pj-cover{max-width:760px;margin-inline:auto;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+@media (min-width:761px){.pj-logo{width:120px;height:120px;border-radius:28px}.gallery figure{flex-basis:260px}}
+.gallery figure{flex:0 0 42vw;max-width:220px;border-radius:18px}
+@media (min-width:761px){.gallery figure{flex-basis:230px;max-width:none}}
+.wk-logo img[src*="/work/"]{padding:0;background:none;border-radius:22px}
